@@ -1,0 +1,5 @@
+/bin/
+/filetype
+*.exe
+*.test
+*.out
